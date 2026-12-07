@@ -10,9 +10,14 @@ fun main() {
     }
 
     maxon()
+    bashkir()
 }
 
 
 fun maxon() {
     println("maxon")
+}
+
+fun bashkir(){
+    println("bashkir")
 }
