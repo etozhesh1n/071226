@@ -8,4 +8,11 @@ fun main() {
 
         println("i = $i")
     }
+
+    maxon()
+}
+
+
+fun maxon() {
+    println("maxon")
 }
