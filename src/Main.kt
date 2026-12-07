@@ -10,10 +10,14 @@ fun main() {
     }
 
     maxon()
+    whysh1n()
 }
 
 
 fun maxon() {
     println("maxon")
+}
+fun whysh1n() {
+    println("whysh1n")
 }
 
